@@ -1,0 +1,1 @@
+import{D as e}from"./format-BsQ5E1mY.js";import{r as t}from"./screens-BNNvDfRx.js";import{n}from"./index-rcXqhMef.js";var r=e(),i=function(){let{slug:e}=n.useParams();return(0,r.jsx)(t,{slug:e})};export{i as component};

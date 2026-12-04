@@ -1,0 +1,1 @@
+import{o as e}from"./screens-BNNvDfRx.js";var t=e;export{t as component};

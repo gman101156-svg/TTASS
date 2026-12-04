@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-paper: #ffffff;
+  --color-canvas: #f4f4f5;
+  --color-line: #e5e5e5;
+  --color-line-strong: #d4d4d4;
+  --color-ink: #141414;
+  --color-body: #404040;
+  --color-muted: #737373;
+  --color-faint: #a3a3a3;
+  --color-red-50: #fdecee;
+  --color-red-600: #c9142f;
+  --color-red-700: #a11026;
+  --color-up: #157a3a;
+  --color-up-soft: #e7f6ec;
+  --color-warn: #92400e;
+  --color-warn-soft: #fef3c7;
+  --color-down-soft: #fdecee;
+}
+
+@layer base {
+  html,
+  body {
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-red-600);
+    outline-offset: 2px;
+  }
+}
