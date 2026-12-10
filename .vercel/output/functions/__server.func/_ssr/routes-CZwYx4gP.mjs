@@ -2,9 +2,9 @@ import { i as __toESM } from "../_runtime.mjs";
 import { C as require_jsx_runtime, Y as require_react, x as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { C as ChevronRight, D as Bot, E as Car, S as Copy, b as EyeOff, c as Sparkles, k as BadgeCheck, l as ShieldCheck, n as Wallet, r as Users, y as Eye } from "../_libs/lucide-react.mjs";
 import { n as toast } from "../_libs/sonner.mjs";
-import { a as fmtDate, b as vehiclePrice, d as totals, f as useDesk, i as compact, l as cashOf, m as CARS, o as fmtWhen, p as BOTS, s as money, u as signalScore, v as TRADERS } from "./router-DJ0s6t_P.mjs";
-import { a as Money, c as TextLink, l as VehicleArt, n as Card, p as useQuotes, r as Empty, s as Pill, t as Btn } from "./ui-D7CGfPVl.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-BSuh7q_5.js
+import { a as fmtDate, b as vehiclePrice, d as totals, f as useDesk, i as compact, l as cashOf, m as CARS, o as fmtWhen, p as BOTS, s as money, u as signalScore, v as TRADERS } from "./router-BFm6zFKi.mjs";
+import { a as Money, c as TextLink, l as VehicleArt, n as Card, p as useQuotes, r as Empty, s as Pill, t as Btn } from "./ui-C-MwioEV.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-CZwYx4gP.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function Dashboard() {

@@ -4,7 +4,7 @@ import { A as ArrowUpFromLine, E as Car, O as Bell, T as ChartLine, _ as Gift, a
 import { a as union, i as string, n as number, r as object, t as literal } from "../_libs/zod.mjs";
 import { t as Toaster } from "../_libs/sonner.mjs";
 import { n as create, t as persist } from "../_libs/zustand.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-DJ0s6t_P.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-BFm6zFKi.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var __defProp = Object.defineProperty;
@@ -1648,7 +1648,7 @@ function DeskShell({ children }) {
 						})]
 					}) : null,
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("main", {
-						className: "mx-auto min-w-0 max-w-7xl px-4 py-5 pb-32 md:px-6 md:pb-10",
+						className: "mx-auto min-w-0 max-w-7xl px-4 py-5 pb-40 md:px-6 md:pb-10",
 						children: [children, /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 							className: "mx-auto mt-10 max-w-3xl text-center text-xs leading-relaxed text-faint",
 							children: "Practice ledger stored on this device. Yields, trades, holds and payouts are simulated. TTSAS is not a broker and is not affiliated with Tesla."
@@ -1911,7 +1911,7 @@ function Quick({ to, label, icon: Icon }) {
 		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Icon, { className: "size-5 text-red-600" }), label]
 	});
 }
-var styles_default = "/assets/styles-KJvPJyzV.css";
+var styles_default = "/assets/styles-BmKF9n9V.css";
 var Route$20 = createRootRoute({
 	head: () => ({
 		meta: [
@@ -1973,45 +1973,45 @@ var Route$20 = createRootRoute({
 		] })]
 	})
 });
-var $$splitComponentImporter$19 = () => import("./routes-BSuh7q_5.mjs");
+var $$splitComponentImporter$19 = () => import("./routes-CZwYx4gP.mjs");
 var Route$19 = createFileRoute("/")({ component: lazyRouteComponent($$splitComponentImporter$19, "component") });
-var $$splitComponentImporter$18 = () => import("./account-BaUlT6Mt.mjs");
+var $$splitComponentImporter$18 = () => import("./account-BBxfBM9B.mjs");
 var Route$18 = createFileRoute("/account")({ component: lazyRouteComponent($$splitComponentImporter$18, "component") });
-var $$splitComponentImporter$17 = () => import("./bots-CzVCxVbv.mjs");
+var $$splitComponentImporter$17 = () => import("./bots-Chnnpo9p.mjs");
 var Route$17 = createFileRoute("/bots")({ component: lazyRouteComponent($$splitComponentImporter$17, "component") });
-var $$splitComponentImporter$16 = () => import("./cars-BFZA87OS.mjs");
+var $$splitComponentImporter$16 = () => import("./cars-O7jE_Avw.mjs");
 var Route$16 = createFileRoute("/cars")({ component: lazyRouteComponent($$splitComponentImporter$16, "component") });
-var $$splitComponentImporter$15 = () => import("./copy-Cfd9cK4H.mjs");
+var $$splitComponentImporter$15 = () => import("./copy-CS-AuRp8.mjs");
 var Route$15 = createFileRoute("/copy")({ component: lazyRouteComponent($$splitComponentImporter$15, "component") });
-var $$splitComponentImporter$14 = () => import("./deposits-C6xJdSYd.mjs");
+var $$splitComponentImporter$14 = () => import("./deposits-Dk23dki0.mjs");
 var Route$14 = createFileRoute("/deposits")({ component: lazyRouteComponent($$splitComponentImporter$14, "component") });
-var $$splitComponentImporter$13 = () => import("./giveaways-BqojlveD.mjs");
+var $$splitComponentImporter$13 = () => import("./giveaways-M-sUDsf9.mjs");
 var Route$13 = createFileRoute("/giveaways")({ component: lazyRouteComponent($$splitComponentImporter$13, "component") });
-var $$splitComponentImporter$12 = () => import("./investments-nD6ukU2y.mjs");
+var $$splitComponentImporter$12 = () => import("./investments-BwAqAjZv.mjs");
 var Route$12 = createFileRoute("/investments")({ component: lazyRouteComponent($$splitComponentImporter$12, "component") });
-var $$splitComponentImporter$11 = () => import("./notifications-CPp9kQDZ.mjs");
+var $$splitComponentImporter$11 = () => import("./notifications-D-donAT2.mjs");
 var Route$11 = createFileRoute("/notifications")({ component: lazyRouteComponent($$splitComponentImporter$11, "component") });
-var $$splitComponentImporter$10 = () => import("./plans-DdR1F9oE.mjs");
+var $$splitComponentImporter$10 = () => import("./plans-BQ3DwsBw.mjs");
 var Route$10 = createFileRoute("/plans")({ component: lazyRouteComponent($$splitComponentImporter$10, "component") });
-var $$splitComponentImporter$9 = () => import("./refer-E0h2nv0O.mjs");
+var $$splitComponentImporter$9 = () => import("./refer-BvTcRFsU.mjs");
 var Route$9 = createFileRoute("/refer")({ component: lazyRouteComponent($$splitComponentImporter$9, "component") });
-var $$splitComponentImporter$8 = () => import("./statement-BEzItyrI.mjs");
+var $$splitComponentImporter$8 = () => import("./statement-BW29ZOM8.mjs");
 var Route$8 = createFileRoute("/statement")({ component: lazyRouteComponent($$splitComponentImporter$8, "component") });
-var $$splitComponentImporter$7 = () => import("./support-CYGs3ump.mjs");
+var $$splitComponentImporter$7 = () => import("./support-D5xqjNsi.mjs");
 var Route$7 = createFileRoute("/support")({ component: lazyRouteComponent($$splitComponentImporter$7, "component") });
-var $$splitComponentImporter$6 = () => import("./trade-fo3Kr9t1.mjs");
+var $$splitComponentImporter$6 = () => import("./trade-DECX6ty_.mjs");
 var Route$6 = createFileRoute("/trade")({ component: lazyRouteComponent($$splitComponentImporter$6, "component") });
-var $$splitComponentImporter$5 = () => import("./verify-DZISK7au.mjs");
+var $$splitComponentImporter$5 = () => import("./verify-ChYl23gp.mjs");
 var Route$5 = createFileRoute("/verify")({ component: lazyRouteComponent($$splitComponentImporter$5, "component") });
-var $$splitComponentImporter$4 = () => import("./vip-Brmegsau.mjs");
+var $$splitComponentImporter$4 = () => import("./vip-CZeRD8Dl.mjs");
 var Route$4 = createFileRoute("/vip")({ component: lazyRouteComponent($$splitComponentImporter$4, "component") });
-var $$splitComponentImporter$3 = () => import("./wallet-CazRlF6k.mjs");
+var $$splitComponentImporter$3 = () => import("./wallet-CfhEAHcn.mjs");
 var Route$3 = createFileRoute("/wallet")({ component: lazyRouteComponent($$splitComponentImporter$3, "component") });
-var $$splitComponentImporter$2 = () => import("./withdrawals-Dn23WiQX.mjs");
+var $$splitComponentImporter$2 = () => import("./withdrawals-C0rzFCCf.mjs");
 var Route$2 = createFileRoute("/withdrawals")({ component: lazyRouteComponent($$splitComponentImporter$2, "component") });
-var $$splitComponentImporter$1 = () => import("./cars._slug-DEJim3J0.mjs");
+var $$splitComponentImporter$1 = () => import("./cars._slug-C1HhJJ-A.mjs");
 var Route$1 = createFileRoute("/cars/$slug")({ component: lazyRouteComponent($$splitComponentImporter$1, "component") });
-var $$splitComponentImporter = () => import("./investments._id-BCi-4VAM.mjs");
+var $$splitComponentImporter = () => import("./investments._id-CRD_IYht.mjs");
 var Route = createFileRoute("/investments/$id")({ component: lazyRouteComponent($$splitComponentImporter, "component") });
 var IndexRoute = Route$19.update({
 	id: "/",

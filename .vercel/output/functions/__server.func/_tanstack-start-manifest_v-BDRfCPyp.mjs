@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-BUOiFGM2.js
+//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-BDRfCPyp.js
 var tsrStartManifest = () => ({ routes: {
 	__root__: {
 		filePath: "/workspace/src/routes/__root.tsx",
@@ -23,20 +23,20 @@ var tsrStartManifest = () => ({ routes: {
 			"/withdrawals"
 		],
 		preloads: [
-			"/assets/index-rcXqhMef.js",
+			"/assets/index-CoYXw18G.js",
 			"/assets/format-BsQ5E1mY.js",
 			"/assets/preload-helper-D60d2_TT.js"
 		],
 		scripts: [{ attrs: {
 			type: "module",
 			async: !0,
-			src: "/assets/index-rcXqhMef.js"
+			src: "/assets/index-CoYXw18G.js"
 		} }]
 	},
 	"/": {
 		filePath: "/workspace/src/routes/index.tsx",
 		children: void 0,
-		preloads: ["/assets/routes-CR1ZsdBO.js", "/assets/ui-C3To7bN6.js"]
+		preloads: ["/assets/routes-JZ3NA7kK.js", "/assets/ui-C3To7bN6.js"]
 	},
 	"/account": {
 		filePath: "/workspace/src/routes/account.tsx",
@@ -126,12 +126,12 @@ var tsrStartManifest = () => ({ routes: {
 	"/cars/$slug": {
 		filePath: "/workspace/src/routes/cars.$slug.tsx",
 		children: void 0,
-		preloads: ["/assets/cars._slug-DXnaF2B-.js"]
+		preloads: ["/assets/cars._slug-CZ3Ke0ky.js"]
 	},
 	"/investments/$id": {
 		filePath: "/workspace/src/routes/investments.$id.tsx",
 		children: void 0,
-		preloads: ["/assets/investments._id-CxGrC3F8.js"]
+		preloads: ["/assets/investments._id-ENwNRBis.js"]
 	}
 } });
 //#endregion
